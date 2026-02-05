@@ -150,11 +150,13 @@ export default function App() {
                         {label}
                       </label>
                       <input
-                        type={i === 1 ? "number" : "text"}
+                        type="text"
                         placeholder={
                           label === "Name"
                             ? "e.g. MILLENNIUM FALCON"
-                            : "https://..."
+                            : label === "Image URL"
+                              ? "https://..."
+                              : "e.g. 1500"
                         }
                         className="w-full bg-white border-2 border-black p-2.5 rounded-xl font-bold outline-none text-sm"
                         value={
